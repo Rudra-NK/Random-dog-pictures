@@ -8,7 +8,8 @@ let lastImage = img.src;
 async function getImg() {
     try {
         btn.classList.add("buton");
-        setTimeout(() => btn.classList.remove("buton"), 200);
+        setTimeout(() => btn.classList.remove("buton"), 100);
+
         btn.disabled = true;
         errorText.textContent = "";
 
